@@ -1,0 +1,6 @@
+node_modules
+server/node_modules
+server/college.db
+server/.env
+uploads
+.DS_Store
